@@ -159,19 +159,19 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/Error'
+            $ref: '#/components/schemas/ApiError'
     NotFound:
       description: Rezervacija ne obstaja
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/Error'
+            $ref: '#/components/schemas/ApiError'
     Conflict:
       description: Termin je že zaseden
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/Error'
+            $ref: '#/components/schemas/ApiError'
 
   schemas:
 
@@ -181,7 +181,7 @@ components:
       enum: [PENDING, CONFIRMED, CANCELLED]
 
     # Oblika napake, ki jo vračamo pri 400, 404 in 409
-    Error:
+    ApiError:
       type: object
       properties:
         code:
