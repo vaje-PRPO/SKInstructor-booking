@@ -6,6 +6,7 @@
 
     <modelVersion>4.0.0</modelVersion>
 
+    <!-- Starševski projekt: Spring Boot samodejno upravlja različice večine knjižnic -->
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
@@ -16,14 +17,14 @@
     <groupId>si.skinstructor</groupId>
     <artifactId>booking-parent</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <packaging>pom</packaging>
-
-    <name>booking-parent</name>
-    <description>SKInstructor Booking</description>
+    <name>booking-service</name>
+    <description>Mikrostoritev za rezervacije (SKInstructor)</description>
 
     <properties>
         <java.version>17</java.version>
     </properties>
+
+    <packaging>pom</packaging>
 
     <modules>
         <module>booking-rest</module>
