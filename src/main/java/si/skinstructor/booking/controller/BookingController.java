@@ -26,7 +26,6 @@ public class BookingController implements BookingApi {
     // POST /bookings
     @Override
     public ResponseEntity<BookingResponse> createBooking(BookingRequest request) {
-
         BookingResponse created = bookingService.createBooking(request);
 
         if (created == null) {
@@ -39,7 +38,6 @@ public class BookingController implements BookingApi {
     // GET /bookings/{id}
     @Override
     public ResponseEntity<BookingResponse> getBookingById(Long id) {
-
         BookingResponse booking = bookingService.getBookingById(id);
 
         if (booking == null) {
