@@ -53,7 +53,7 @@
         <!-- Podatkovni nivo -->
         <dependency>
             <groupId>si.skinstructor</groupId>
-            <artifactId>booking-data</artifactId>
+            <artifactId>booking-persistence</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

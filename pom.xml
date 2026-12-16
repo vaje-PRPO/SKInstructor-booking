@@ -29,7 +29,7 @@
     <modules>
         <module>booking-rest</module>
         <module>booking-business</module>
-        <module>booking-data</module>
+        <module>booking-persistence</module>
     </modules>
 
     <dependencies>
